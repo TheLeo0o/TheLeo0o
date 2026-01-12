@@ -12,7 +12,7 @@
 <br>
 
 <p align="center">
-    <a href="[www.linkedin.com/in/leonardo-vinicius-rezende](https://www.linkedin.com/in/leonardo-vinicius-rezende/)">
+     <a href="https://www.linkedin.com/in/leonardo-vinicius-rezende/" target="_blank">
         <img 
             alt="Linkedin" 
             title="Me siga no LinkedIn" 
@@ -121,3 +121,4 @@
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
 
 />
+
