@@ -30,7 +30,7 @@
     alt="Java"
     title="Java"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
 />
 <img
@@ -38,7 +38,7 @@
     alt="Python"
     title="Python"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
 />
 <img
@@ -46,7 +46,7 @@
     alt="Javascript"
     title="Javascript"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
 />
 <img
@@ -54,7 +54,7 @@
     alt="HTML"
     title="HTML"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg"
 />
 <img
@@ -62,7 +62,7 @@
     alt="CSS"
     title="CSS"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain.svg"
 />
 <img
@@ -70,7 +70,7 @@
     alt="C#"
     title="C#"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg"
 />
 <img
@@ -78,7 +78,7 @@
     alt="C"
     title="C"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="images/C.svg"
 />
 <img
@@ -86,7 +86,7 @@
     alt="SQL"
     title="SQL"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
 />
 <br>
@@ -101,7 +101,7 @@
     alt="Django"
     title="Django"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"
 />
 <img
@@ -109,7 +109,7 @@
     alt="VueJS"
     title="VueJS"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"
 />
 <img
@@ -117,9 +117,9 @@
     alt="React"
     title="React"
     width="50px"
-    style="padding-right: 10px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-
 />
+
 
 
