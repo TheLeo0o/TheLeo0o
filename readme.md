@@ -3,7 +3,7 @@
 ## Quem sou eu?
 
 <h3>
-    Me chamo Leonardo Vinicius de Rezende, tenho 20 anos, sou natural de Santa Catarina, Brasil. Atualmente, estou cursando Bacharelado em Sistemas de Informação no IFC Araquari no terceiro ano. Sou movido por curiosidade e criatividade. A música me da ritmo, o esporte me traz a energia e tecnologia torna minhas ideias realidade!!!
+    Me chamo Leonardo Vinicius de Rezende, tenho 21 anos, sou natural de Santa Catarina, Brasil. Atualmente, estou cursando Bacharelado em Sistemas de Informação no IFC Araquari no terceiro ano. Sou movido por curiosidade e criatividade. A música me da ritmo, o esporte me traz a energia e tecnologia torna minhas ideias realidade!!!
 </h3>
 
 #### Ouçam Alan Walker 🝪, vocês irão gostar 😀
